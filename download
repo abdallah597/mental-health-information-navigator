@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+storage/*
+!storage/.gitkeep
+data/*.pdf
+!data/mental_health_book.pdf
+!data/.gitkeep
+evaluation/results/*
+!evaluation/results/README.md
